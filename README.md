@@ -77,3 +77,8 @@ Las credenciales temporales del Learner Lab vencen cada 4 horas. Actualiza los s
 
 - No se usan dependencias de producción fuera de la librería estándar de Node.js.
 - `sonar-project.properties` incluye placeholders `TODO_projectKey` y `TODO_organization`.
+
+
+TEST CAMBIO: 
+Usuario: admin
+CONTRASEÑA Lj;>9+59XaES
